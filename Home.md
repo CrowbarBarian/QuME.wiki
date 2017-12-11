@@ -5,7 +5,7 @@ QuME was written to exclusively use wxWidgets so it should be pretty much platfo
 I'd really like some help improving my code, contributions are welcome.
 
 ## What it does
-QuME is simply a map geometry exporter for Quake 2. Old, I know. But the format is understandable, so I worked with what I know. It will open a standard Quake 2 .bsp file, and export to a WaveFront .obj/.mtl file set. It also lets you examine the properties of various map data, like textures and entities. It's not much to look at now, bit it'll get better in the future.
+QuME is simply a map geometry exporter for Quake 2. Old, I know. But the format is understandable, so I worked with what I know. It will open a standard Quake 2 .bsp file, and export to a WaveFront .obj/.mtl file set. It also lets you examine the properties of various map data, like textures and entities. It's not much to look at now, but it'll get better in the future.
 
 I want to make improvements to QuME, perhaps more browsers and exporters. Along with an improved raw brush decompiler.
 
