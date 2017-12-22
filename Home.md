@@ -9,6 +9,9 @@ QuME is simply a map geometry exporter for Quake 2. Old, I know. But the format 
 
 I want to make improvements to QuME, perhaps more browsers and exporters. Along with an improved raw brush decompiler.
 
+## What It Needs To Run
+QuME needs to have the Quake 2 .pak files extracted to the baseq2 folder. It currently uses .bsp files and .wal files only. To open the .obj/.mtl files generated via export in your 3D modeling app, you will need the .wal files converted over to .jpg and in the same folder as the originals.
+
 ## The Code
 QuME was written in C++. I tried to separate each bsp chunk handler into a separate source file, along with a central manager object, QuME_BSP_Data. The main application message handlers are in QuME_Main.cpp, which is responsible for creating and maintaining the UI. I tried experimenting with threading for the BSP load processing steps to speed up UI response times, and for a nifty progress bar.
 
