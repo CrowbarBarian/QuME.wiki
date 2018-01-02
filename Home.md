@@ -1,6 +1,6 @@
 # Welcome to the QuME wiki!
 ## What you need to start
-QuME was written to exclusively use wxWidgets so it should be pretty much platform independent as long as you have wxWidgets installed on your system. It also requires OpenGL, but it really isn't used at this point, it's just a placeholder for future expansion. The render loop is in place and active, but I haven't written anything that uses it yet. It just shows a black square to the right for now. This is a Code::Blocks project, so you'll also need that to compile right now. The settings are for a Linux system, but aside from the library linkage, nothing else should need to be changed for, say, Windows. I'd like to get some sort of platform independent makefile system in place, someday...
+QuME was written to exclusively use wxWidgets so it should be pretty much platform independent as long as you have wxWidgets installed on your system. This is a Code::Blocks project, so you'll need that to compile right now. The settings are for a Linux system, but aside from the library linkage, nothing else should need to be changed for, say, Windows. I'd like to get some sort of platform independent makefile system in place, someday...
 
 I'd really like some help improving my code, contributions are welcome.
 
